@@ -9,7 +9,6 @@ A modern, mobile-friendly group video chat app.
   <img width="48%" alt="Screenshot 2" src="https://github.com/user-attachments/assets/724c5e20-271e-44af-a490-ba91b21f4995" />
 </p>
 
-
 ## ✨ Features
 
 - Email signup & login system
@@ -29,4 +28,4 @@ Open `index.html` on any HTTPS host or `localhost` (camera needs a secure origin
 
 ---
 
-Made  by Nish 💜
+Made  by Nishi 💜
